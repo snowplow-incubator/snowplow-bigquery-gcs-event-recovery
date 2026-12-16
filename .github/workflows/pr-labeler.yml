@@ -3,8 +3,14 @@ on:
   pull_request:
     types: [opened]
 
+permissions:
+  contents: read
+
 jobs:
   pr-labeler:
+    permissions:
+      contents: read # read the labeler config
+      pull-requests: write # label the PR
     runs-on: ubuntu-latest
     steps:
       - uses: TimonVS/pr-labeler-action@v3
