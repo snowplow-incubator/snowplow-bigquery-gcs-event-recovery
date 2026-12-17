@@ -14,7 +14,7 @@ jobs:
       issues: write # create the label if it does not exist
     runs-on: ubuntu-latest
     steps:
-      - uses: TimonVS/pr-labeler-action@v3
+      - uses: TimonVS/pr-labeler-action@bd0b592a410983316a454e3d48444608f028ec8e # v3.1.0
         with:
           configuration-path: .github/workflows/config/pr-labeler.yml
         env:
